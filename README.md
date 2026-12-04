@@ -53,7 +53,7 @@ grep iptable_nat /etc/modules-load.d/ip_tables.conf
 - `charly.yml` — the `docker-ce:` candy entity (the per-distro package + repo
   arms, the `iptable_nat` `run:` step, the `check:` assertions) and the embedded
   `docker-ce-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
